@@ -1,0 +1,23 @@
+# 敏感配置
+config.conf
+credentials.json
+*.env
+
+# 日志
+logs/
+*.log
+*.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+{
+    "name": "my_gpu_task",
+    "exec_type": "python3",
+    "workdir": "/opt/data/private/moffusion",
+    "script": "import torch\nprint('CUDA available:', torch.cuda.is_available())\nif torch.cuda.is_available():\n    print('GPU:', torch.cuda.get_device_name(0))\nprint('Task completed!')",
+    "gpu_type": "NVIDIA_A100_SXM4_80GB",
+    "gpu_count": 1,
+    "cpu": 4,
+    "memory": "16GB",
+    "env_type": "私有"
+}

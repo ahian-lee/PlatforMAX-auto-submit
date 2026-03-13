@@ -1,0 +1,9 @@
+{
+    "server_url": "http://172.16.79.142/",
+    "job_url": "http://172.16.79.142/index.html#/job/ai/list",
+    "username": "YOUR_USERNAME",
+    "password": "YOUR_PASSWORD",
+    "task_dir": "./tasks",
+    "poll_interval": 60,
+    "default_workdir": "/opt/data/private/moffusion"
+}
